@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "ef58a7bf-709a-4c24-bad4-a716df54e943"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -20,6 +21,9 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
+            "baseHref": "./",
+            "deployUrl": "./",
+            "outputPath": "dist/angular-desktop-app",
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",

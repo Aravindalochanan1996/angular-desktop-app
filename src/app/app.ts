@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { TicTacToeComponent } from './tic-tac-toe.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, TicTacToeComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
