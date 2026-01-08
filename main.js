@@ -11,12 +11,14 @@ function createWindow() {
     }
   });
 
-  win.loadFile(
-    path.join(__dirname, 'dist/angular-desktop-app/browser/index.html')
-  );
+  // Determine the correct path based on environment
+  const indexPath = path.join(__dirname, 'dist/angular-desktop-app/browser/index.html');
+  
+  win.loadFile(indexPath);
   win.webContents.on('did-fail-load', (e, code, desc, url) => {
-  console.error('FAILED LOAD:', url);
-});
+    console.error('FAILED LOAD:', url);
+    console.error('Attempted to load from:', indexPath);
+  });
 }
 
 

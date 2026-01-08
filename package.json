@@ -14,6 +14,10 @@
   "build": {
     "appId": "com.example.angularapp",
     "productName": "AngularDesktopApp",
+    "files": [
+      "main.js",
+      "dist/**/*"
+    ],
     "win": {
       "target": "nsis"
     }
